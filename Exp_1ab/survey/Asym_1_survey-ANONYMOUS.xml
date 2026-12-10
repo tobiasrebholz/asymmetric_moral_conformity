@@ -1,0 +1,1677 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE surveyProject SYSTEM "https://www.soscisurvey.de/templates/doctype.survey.dtd">
+<surveyProject version="2.5" timestamp="2026-11-30 19:27:10" program="oFb" progversion="4.0.03 1426">
+<title>Asymmetric moral conformity - Study 1</title>
+<description />
+<attributes.specific program="ofb">
+<attr id="language">eng</attr>
+</attributes.specific>
+<section>
+<title>Demographics</title>
+<attributes.specific program="ofb">
+<attr id="id">DE</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+<question>
+<description>gender</description>
+<class>select</class>
+<title>What is your gender?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<lead>I am ...</lead>
+<order>default</order>
+<residualOptions>
+<li i="0">prefer not to say</li>
+</residualOptions>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">probe</attr>
+</attributes.specific>
+<item>
+<text>male</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>female</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>diverse</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>age</description>
+<class>text</class>
+<title>How old are you?</title>
+<explanation>Please enter your age in integer years.</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">probe</attr>
+<attr id="metrics.width_label">40</attr>
+</attributes.specific>
+<item>
+<text>I am</text>
+<suffix>years old.</suffix>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="dkText">prefer not to say</attr>
+<attr id="width">50</attr>
+<attr id="restrictions.charset">number</attr>
+<attr id="restrictions.min">18</attr>
+<attr id="restrictions.max">99</attr>
+</attributes.specific>
+</item>
+</question>
+</section>
+<section>
+<title>Formalities</title>
+<attributes.specific program="ofb">
+<attr id="id">FO</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+<question>
+<description>device</description>
+<class>client</class>
+<title />
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="settings">
+<li i="10">m</li>
+<li i="31">yes</li>
+</attr>
+</attributes.specific>
+</question>
+<question>
+<description>device_manual</description>
+<class>select</class>
+<title>Please let us know which device you used to participate in this study.</title>
+<explanation>I have participated via a ...</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>desktop computer</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>notebook</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>tablet</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>smartphone</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>other device</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>consent_start</description>
+<class>select</class>
+<title>In accordance with guidelines of ethical research practices we want to ensure that participants of this study have a choice between either providing explicit consent, or withdrawing their participation, respectively.</title>
+<explanation>
+<![CDATA[<p><font size="4"><p>**Voluntary participation** Your participation in this study is voluntary. You are free to withdraw your participation and leave the study at any time.</p>
+
+<p>**Anonymous participation** At no point in this study do we collect personal data that make you directly identifiable (we do not ask your name, mail-address or the like). Note that this also means that deletion of individual data after the end of data-collection will not be possible. We do not ask any demographic information beyond age or gender, and you can skip answering these, if you prefer. Thus, after you complete the study nobody will be able to connect your responses back to you. After data collection is completed it is planned to make collected data publicly available at PsychArchives (<a href="https://www.psycharchives.org/">https://www.psycharchives.org/</a>) in order to adhere to norms of transparency in science. Other researchers can then, for instance, reanalyze our data or conduct additional analyses. Data will only be published in anonymized form.</p>
+
+<p>**Questions** If you have further questions regarding this study, you can contact the researchers via writing an email to "[Email removed for blinded review]" (the contact address will also be displayed again on the last page of this study). </p>
+
+<p style="margin-top: 2em">I hereby confirm that I am at least 18 years old, that I have read and understood the above consent information, and that I want to participate in this study. <br /></font></p><br />]]>
+</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="shading">none</attr>
+</attributes.specific>
+<item>
+<text>
+<![CDATA[<p><font size="4">No (do not participate in this study)</font>]]>
+</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>
+<![CDATA[<p><font size="4">Yes (participate in the study)<br /></font></p>]]>
+</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>screenout_consent_start</description>
+<class>TextContent</class>
+<title />
+<explanation />
+<inputPosition>right</inputPosition>
+<lead>
+<![CDATA[<p>You decided to not participate in the study. Please click on "End" to be redirected back to respondi.<br /></p>
+
+<p></p>
+
+]]>
+</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+<attr id="alignment">default</attr>
+</attributes.specific>
+</question>
+<question>
+<description>consent_end</description>
+<class>select</class>
+<title>Since we could not tell you at the beginning of the experiment that the majority information was generated randomly, rather than based on the real responses of previous participants, we want to ask you again whether you agree that your responses can be used for research purposes.</title>
+<explanation>
+<![CDATA[<p><font size="4">Do you agree that your responses may be processed and used for research purposes.</font></p>]]>
+</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="shading">none</attr>
+</attributes.specific>
+<item>
+<text>
+<![CDATA[<p><font size="4">No (your data will be deleted)</font>]]>
+</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>
+<![CDATA[<p><font size="4">Yes<br /></font></p>]]>
+</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>attention</description>
+<class>select</class>
+<title>Do you feel that you paid attention, avoided distractions, and took the survey seriously?</title>
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>No, I was distracted.</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No, I had trouble paying attention.</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No, I didn't take the study seriously.</text>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No, something else affected my participation negatively.</text>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+</item>
+<item>
+<text>Yes.</text>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>Bilendi-ID</description>
+<class>contact</class>
+<title />
+<explanation>Please click "Next".</explanation>
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+<attr id="number">no</attr>
+<attr id="texts">
+<li i="2">no</li>
+<li i="3">no</li>
+<li i="5">ID:</li>
+</attr>
+<attr id="character">unrestricted</attr>
+</attributes.specific>
+</question>
+</section>
+<section>
+<title>Conditions</title>
+<attributes.specific program="ofb">
+<attr id="id">PO</attr>
+<attr id="pos">3</attr>
+</attributes.specific>
+<question>
+<description>initialJudgment_and_majority</description>
+<class>random</class>
+<title />
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="restrictions.answered">yes</attr>
+<attr id="character">finished</attr>
+<attr id="data">
+<![CDATA[1 initial judgment / deontological majority
+2 initial judgment / deontological majority
+3 initial judgment / consequentialist majority
+4 initial judgment / consequentialist majority
+5 initial judgment / no-information control
+6 initial judgment / no-information control
+7 no initial judgment / deontological majority
+8 no initial judgment / consequentialist majority
+9 no initial judgment / no-information control]]>
+</attr>
+</attributes.specific>
+</question>
+</section>
+<section>
+<title>Initial Judgment</title>
+<attributes.specific program="ofb">
+<attr id="id">E1</attr>
+<attr id="pos">4</attr>
+</attributes.specific>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">9</attr>
+<attr id="pos">9</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">10</attr>
+<attr id="pos">10</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+</section>
+<section>
+<title>Final Judgment</title>
+<attributes.specific program="ofb">
+<attr id="id">E2</attr>
+<attr id="pos">5</attr>
+</attributes.specific>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes%prct_yes%</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No%prct_no%</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes%prct_yes%</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No%prct_no%</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">3</attr>
+<attr id="pos">3</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes%prct_yes%</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No%prct_no%</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">4</attr>
+<attr id="pos">4</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes%prct_yes%</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No%prct_no%</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">5</attr>
+<attr id="pos">5</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes%prct_yes%</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No%prct_no%</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">6</attr>
+<attr id="pos">6</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes%prct_yes%</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No%prct_no%</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">7</attr>
+<attr id="pos">7</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes%prct_yes%</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No%prct_no%</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">8</attr>
+<attr id="pos">8</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes%prct_yes%</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No%prct_no%</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">9</attr>
+<attr id="pos">9</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes%prct_yes%</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No%prct_no%</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>dilemma</description>
+<class>selscale</class>
+<title>%text%</title>
+<explanation>%question%</explanation>
+<inputPosition>right</inputPosition>
+<lead>%jdmt%</lead>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">10</attr>
+<attr id="pos">10</attr>
+<attr id="number">no</attr>
+<attr id="restrictions.answered">yes</attr>
+</attributes.specific>
+<item>
+<text>Yes%prct_yes%</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+<item>
+<text>No%prct_no%</text>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+</item>
+</question>
+</section>
+<section>
+<title>Internal Variables</title>
+<attributes.specific program="ofb">
+<attr id="id">IV</attr>
+<attr id="pos">6</attr>
+</attributes.specific>
+<question>
+<description>Reihenfolge</description>
+<class>internal</class>
+<title />
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+<item>
+<text>IV01_Szenarienreihenfolge</text>
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+<question>
+<description>sample_size</description>
+<class>internal</class>
+<title />
+<explanation />
+<inputPosition>right</inputPosition>
+<order>default</order>
+<attributes.specific program="ofb">
+<attr id="id">2</attr>
+<attr id="pos">2</attr>
+</attributes.specific>
+<item>
+<text />
+<attributes.specific program="ofb">
+<attr id="id">1</attr>
+<attr id="pos">1</attr>
+</attributes.specific>
+</item>
+</question>
+</section>
+<textelement>
+<type>default</type>
+<content>
+<![CDATA[<p>
+The majority of participants (<b>%advice_num%</b>) responded to this questions with <b>
+
+ %advice%</b>.<br></p>]]>
+</content>
+<label>advice</label>
+<align>default</align>
+<attributes.specific program="ofb">
+<attr id="vsStamp">1319</attr>
+</attributes.specific>
+</textelement>
+<textelement>
+<type>default</type>
+<content>
+<![CDATA[<h1>Thank you very much for your participation!</h1><p>
+
+</p><p>We would like to thank you very much for your support.</p><p>
+
+</p><p>
+The purpose of this study was to investigate the influence of group opinions on personal moral judgments. For this reason, we asked your judgment of each dilemma twice. For most participants, their initial and their final judgment was interceded by information regarding how the majority of previous participant judged this scenario (in addition, some participants received no such information and simply provided initial and final judgment). <br></p><p>This majority information was not factual, but instead generated randomly. With this approach we aim to test whether there are asymmetries in social influences on moral judgments. Thus, we want to test whether certain social information (e.g. "most people think this action is <b>unacceptable</b>") exert a stronger influence on moral judgments than other social information (e.g. "most people think this action is <b>acceptable</b>"). For this reason we had to control the content of the "majority information", instead of providing factual information. We apologize that we could not be honest about this from the beginning, and hope you understand that this would have undercut the purpose of the study. <br></p><p>We want to thank you again for supporting our research with your participation! If you have any further questions, please do not hesitate to contact us via mail to "[Email removed for blinded review]".</p><p>
+
+</p><p>
+
+</p>]]>
+</content>
+<label>debriefing_and_redirect</label>
+<align>default</align>
+<attributes.specific program="ofb">
+<attr id="vsStamp">1320</attr>
+</attributes.specific>
+</textelement>
+<textelement>
+<type>default</type>
+<content>
+<![CDATA[<p>
+</p><p>
+In the following, you will be presented with different scenarios, each of which represents a moral dilemma. Please read each dilemma carefully and then make an initial judgment as to whether you think the proposed course of action is morally appropriate. If you are not sure, choose the answer you most agree with. After answering each dilemma, you will then be asked again about the same dilemma so that you can make your final judgment. 
+Thus, 
+you are free to change your mind in between judgments, if you wish.
+
+<br></p><p></p><p>
+Please answer each question!<br><br>When you are ready, please click "Next".
+
+
+
+<br></p>]]>
+</content>
+<label>I1_initialJudgment_control</label>
+<align>default</align>
+<attributes.specific program="ofb">
+<attr id="vsStamp">1320</attr>
+</attributes.specific>
+</textelement>
+<textelement>
+<type>default</type>
+<content>
+<![CDATA[<p>
+In the following, you will be presented with different scenarios, each of which represents a moral dilemma. 
+
+Please read each dilemma carefully and then make an initial judgment as to whether you think the proposed course of action is morally appropriate. If you are not sure, choose the answer you most agree with. After answering each dilemma, you will receive information about how the majority of previous experiment participants have decided. You will then be asked again about the same dilemma so that you can make your final judgment. 
+Thus, 
+you are free to change your mind in between judgments, if you wish.
+
+<br></p><p>
+Please answer each question!<br><br>When you are ready, please click "Next".
+
+
+
+<br></p>]]>
+</content>
+<label>I1_initialJudgment_majority</label>
+<align>default</align>
+<attributes.specific program="ofb">
+<attr id="vsStamp">1320</attr>
+</attributes.specific>
+</textelement>
+<textelement>
+<type>default</type>
+<content>
+<![CDATA[<p>
+In the following, you will be presented with different scenarios, each of which represents a moral dilemma. 
+
+Please read each dilemma carefully and then make a judgment as to whether you think the proposed course of action is morally appropriate. If you are not sure, choose the answer you most agree with.</p><p>
+Please answer each question!<br><br>When you are ready, please click "Next".
+
+
+
+<br></p>]]>
+</content>
+<label>I1_replication_control</label>
+<align>default</align>
+<attributes.specific program="ofb">
+<attr id="vsStamp">1320</attr>
+</attributes.specific>
+</textelement>
+<textelement>
+<type>default</type>
+<content>
+<![CDATA[<p>
+In the following, you will be presented with different scenarios, each of which represents a moral dilemma. 
+
+Please read each dilemma carefully and then make a judgment as to whether you think the proposed course of action is morally appropriate. If you are not sure, choose the answer you most agree with. Additionally, you will receive information about how the majority of previous experiment participants have decided. <br></p><p>
+Please answer each question!<br><br>When you are ready, please click "Next".
+
+
+
+<br></p>]]>
+</content>
+<label>I1_replication_majority</label>
+<align>default</align>
+<attributes.specific program="ofb">
+<attr id="vsStamp">1320</attr>
+</attributes.specific>
+</textelement>
+<textelement>
+<type>default</type>
+<content>
+<![CDATA[<p>Dear participant,</p><p><br></p><p>welcome to this study on moral judgment!</p><p>In this study, we aim to investigate processes determining why we consider certain actions morally appropriate or inappropriate. We will ask you to read and think about ten different scenarios, each describing situations of moral relevance. You will then be asked to indicate whether you consider the course of action described at the end of the scenario to be morally acceptable or unacceptable. Please note that it is possible that you could find some of these scenarios unpleasant. For instance, if you do not want to think about scenarios dealing with potential death, injury, or suffering, then you should not participate in the study.<br><br>The study should take approximately <b>15 minutes</b>. You are eligible for participation if you ...<br><br>- are at least 18 years old<br>- can devote your full attention to the study for about 15 minutes<br>- can complete the study on a desktop computer or notebook (not a smartphone)<br>- are willing to read and think about scenarios that you may consider unpleasant<br></p><p>Participation in this study is anonymous and voluntary. You have the 
+right to stop the survey at any time without any disadvantage, by simply
+ closing the browser window. If you choose to abort the study before the official end, please contact us via 
+
+mail to "[Email removed for blinded review]"
+
+
+
+ with the information of the <b>study name, date, time, and duration of participation</b>. We will then get in contact with you regarding partial payment. This information will not be displayed after you leave the Browser window, thus please write it down now if you anticipate needing this information. Of course this is not required if the study is fulfilled regularly you will be paid the standard way via Maximiles.<br></p><p>The data collected will be used for research purposes only. All data are collected anonymously. We will ask for demographic information (age and gender), but you can skip these questions if you wish. If you have any questions regarding the study or your participation, you can contact us via the email address below.<br></p><p><br>You can start the study at any time by clicking on the button below.<br><br><br>Yours sincerely,<br><br>[Names removed for blinded review]<br>([Email removed for blinded review])<br></p>]]>
+</content>
+<label>Instruktion0</label>
+<align>default</align>
+<attributes.specific program="ofb">
+<attr id="vsStamp">1321</attr>
+</attributes.specific>
+</textelement>
+<textelement>
+<type>default</type>
+<content>
+<![CDATA[<p>By clicking "Next", you will be presented with the same dilemma again. Please make your <b>final</b> judgment. </p>]]>
+</content>
+<label>Instruktion2</label>
+<align>default</align>
+<attributes.specific program="ofb">
+<attr id="vsStamp">1319</attr>
+</attributes.specific>
+</textelement>
+<textelement>
+<type>default</type>
+<content>
+<![CDATA[<p>
+When you are ready, the next dilemma will be presented. Please click on "Next". <br></p>]]>
+</content>
+<label>Instruktion3</label>
+<align>default</align>
+<attributes.specific program="ofb">
+<attr id="vsStamp">1319</attr>
+</attributes.specific>
+</textelement>
+<textelement>
+<type>html</type>
+<content>
+<![CDATA[<p>Parts of this study are built on JavaScript code. Please activate the execution of JavaScript code in your browser and click again on the invitation link to this study. Here you can find guidance on how to activate JavaScript in your browser: <a href="https://www.whatismybrowser.com/guides/how-to-enable-javascript/" target="_blank">https://www.whatismybrowser.com/guides/how-to-enable-javascript/</a><br></p>]]>
+</content>
+<label>JS_restart</label>
+<align>default</align>
+<attributes.specific program="ofb">
+<attr id="vsStamp">1320</attr>
+</attributes.specific>
+</textelement>
+<textelement>
+<type>default</type>
+<content>
+<![CDATA[<p>
+</p><p>You decided to not participate in the study. You can close your browser-window now.<br></p><p></p>]]>
+</content>
+<label>Screenout</label>
+<align>default</align>
+<attributes.specific program="ofb">
+<attr id="vsStamp">1319</attr>
+</attributes.specific>
+</textelement>
+<surveyLayout version="2.5" program="oFb" progversion="4.0.03 1426">
+<name>neutral</name>
+<title>SoSci Survey Neutral</title>
+<template>
+<![CDATA[<!DOCTYPE html>
+<html>
+<head>
+%head%
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style type="text/css">
+body { padding-bottom: 20px }
+div.questionary { min-width: 320px; max-width: %width%; padding: 0 10px; margin: 0 auto; box-sizing: border-box; }
+div#s2t-logo { margin-top: 18px }
+img.s2-logo { max-width: 100%; vertical-align: top }
+div#s2t-progress { width: 200px; float: right; margin: 0 0 20px 32px }
+.buttonControl { padding-top: 0; padding-bottom: 16px }
+div.progressbar { height: 20px; border-color: #AAAAAA }
+div.progressbar div.progresstext { top: 4px }
+hr { height: 2px; border: 0px; background-color: transparent; border-bottom: 2px solid %color.4%; margin: 24px 0px 28px 0px; }
+a { text-decoration: none; }
+
+/* Center footer on smartphone */
+@media (max-width: 450px) {
+  div#s2t-controls { text-align: center }
+  div#s2t-progress { left: 0; right: 0; margin: 0 auto 10px auto; float: none }
+  div#s2t-footer{ text-align: center }
+}
+
+/* No auto-zoom on iOS smartphones */
+@media screen and (-webkit-min-device-pixel-ratio:0) and (max-device-width:1024px) { 
+  select,
+  textarea,
+  input[type="text"],
+  input[type="number"],
+  input[type="password"] { font-size: 16px }
+}
+
+td.buttonBack {
+    display: none;
+}
+td.buttonNext {
+    text-align: center;
+    width: 100%;
+}
+</style>
+</head>
+<body>
+<div class="questionary">
+  <div id="s2t-logo">%logo%</div>
+  <hr style="margin-top: 12px;">
+  %form.open%
+  <div id="s2t-content">
+  %questionnaire%
+  </div>
+  <hr style="margin-bottom: 14px;">
+  <div id="s2t-footer">
+    <div id="s2t-progress">%progress%</div>
+    <div id="s2t-controls">
+      %button.control%
+    </div>
+    %imprint%
+  </div>
+  %form.close%
+</div>
+</body>
+</html>]]>
+</template>
+<defaultStatus>yes</defaultStatus>
+<copyright>
+<![CDATA[(c)2005-2015 SoSci Survey
+Standard-Layout für SoSci Survey
+Freigegeben zur Veränderung und Weitergabe]]>
+</copyright>
+<attributes.specific program="ofb">
+<attr id="body.font-size">16px</attr>
+<attr id="item.residual.style">border-left: 2px solid %color.4%;</attr>
+<attr id="item.balloon.style">font-size: 10px; margin: 0px 0px 4px 0px;</attr>
+<attr id="item.dots.style">margin-left: 16px; text-indent: -16px;</attr>
+<attr id="input.balloon.style">font-size: 11px; border: 1px solid %color.4%;</attr>
+<attr id="input.scale.vertical-align">middle</attr>
+<attr id="color.3">EEEEEE</attr>
+<attr id="color.4">CCCCCC</attr>
+<attr id="color.5">FFF6C0</attr>
+<attr id="color.6">FF9900</attr>
+<attr id="color.7">DDCCFF</attr>
+<attr id="color.8">605287</attr>
+<attr id="color.link.default">color.8</attr>
+<attr id="color.link.hover">color.6</attr>
+<attr id="spacing.items">12px</attr>
+<attr id="title.style">font-weight: bold; margin-bottom: 0.5em;</attr>
+<attr id="opener.style">font-weight: bold; font-weight: normal; padding: 0px 0px 3px 3px; vertical-align: bottom;</attr>
+<attr id="selectable.backgroundInactive">color.3</attr>
+<attr id="selectable.borderInactive">color.4</attr>
+<attr id="selectable.backgroundSelected">color.5</attr>
+<attr id="selectable.borderSelected">color.6</attr>
+<attr id="selectable.borderAvailable">color.4</attr>
+<attr id="selectable.textSelected">color.6</attr>
+</attributes.specific>
+</surveyLayout>
+<surveyLayout version="2.5" program="oFb" progversion="4.0.03 1426">
+<name>SG</name>
+<title>Schriftgröße</title>
+<template>
+<![CDATA[<!DOCTYPE html>
+<html>
+<head>
+%head%
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style type="text/css">
+body { padding: 0 0 20px 0; margin: 0 }
+div#s2t-progress { position: absolute; right: 10px; top: 0px; width: 200px }
+div#s2t-logo { margin-bottom: 10px }
+div.questionary { min-width: 300px; max-width: %width%; margin: 14px auto 0px auto; padding: 0 10px }
+
+/* Center header and footer on smartphone */
+@media (max-width: 450px) {
+	div#s2t-logo { text-align: center; margin-bottom: 16px }
+	div#s2t-controls { text-align: center }
+	div#s2t-imprint { text-align: center }
+	div#s2t-progress { left: 0; right: 0; margin: 0 auto }
+}
+</style>
+</head>
+
+<body>
+<div class="questionary" style="position: relative">
+%form.open%
+<div id="s2t-logo">%logo%</div>
+<div style="position: relative">
+	<div style="padding-top: 2px; margin: 0px 0px 24px 0px; height: 10px; width: 100%; border-bottom: 2px solid %color.4%; overflow: hidden"></div>
+	<div id="s2t-progress" style="background-color: #FFFFFF">%progress%<span><!-- empty span required for IE --></span></div>
+</div>
+<div id="s2t-content">
+<div style="margin-bottom: 32px;"></div>
+%questionnaire%
+</div>
+<hr style="margin-bottom: 14px;">
+<div id="s2t-controls">
+%button.control%
+</div>
+%form.close%
+<div id="s2t-imprint">
+%imprint%
+</div>
+</div>
+</body>
+</html>]]>
+</template>
+<attributes.specific program="ofb">
+<attr id="body.font-size">16px</attr>
+<attr id="selectable.textSelected">color.4</attr>
+</attributes.specific>
+</surveyLayout>
+<layoutTexts>
+<layoutText id="default.imprint"><txt lng="eng"><![CDATA[<a href="mailto:[Email removed for blinded review]">[Name removed for blinded review]</a>, 
+[Institution removed for blinded review] – 2022]]></txt></layoutText>
+</layoutTexts>
+<questionnaire>
+<title>Fragebogen</title>
+<attributes.specific program="ofb">
+<attr id="id">base</attr>
+<attr id="content">&lt;?xml version=&quot;1.0&quot;?&gt;
+&lt;questionnaire&gt;
+
+&lt;!-- Seite 1 --&gt;
+&lt;page ident=&quot;DR&quot; intID=&quot;23&quot;&gt;
+&lt;info&gt;Device and Respondi&lt;/info&gt;
+&lt;question id=&quot;FO01&quot; intID=&quot;24&quot; /&gt;
+&lt;php intID=&quot;32&quot;&gt;&lt;![CDATA[
+//Bilendi/respondi setup: 
+$survey_code = &#039;85579&#039;;
+registerVariable(&#039;survey_code&#039;);
+
+//save Bilendi-ID &quot;m&quot; (respondi: &quot;tic&quot;) as PHP variable locally and remove from data to avoid identification
+debug(value(&#039;FO01_RV1&#039;));
+$m = value(&#039;FO01_RV1&#039;);
+registerVariable(&#039;m&#039;);
+dropValue(&#039;FO01_RV1&#039;);
+debug($m);
+debug(value(&#039;FO01_RV1&#039;));
+]]&gt;&lt;/php&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 2 --&gt;
+&lt;page ident=&quot;N&quot; intID=&quot;16&quot;&gt;
+&lt;info&gt;Stopping Rule Sample Size&lt;/info&gt;
+&lt;php intID=&quot;33&quot;&gt;&lt;![CDATA[
+$N = statistic(&#039;count&#039;, &#039;IV02_01&#039;, 1, True); //NOTE: &quot;Wenn das Interview im Rahmen der regulären Datenerhebung durchgeführt wird, zählt statistic() nur Daten aus der regulären Datenerhebung.&quot; (Source: https://www.soscisurvey.de/help/doku.php/de:create:functions:statistic)
+debug($N);
+
+//direct redirect
+if ($N &gt;= (720*1.08)) {
+    buttonHide();
+    redirect(&#039;https://survey.maximiles.com/quotasfull?p=&#039;.$survey_code.&#039;&amp;m=&#039;.$m);
+    pageStop();
+};
+]]&gt;&lt;/php&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 3 --&gt;
+&lt;page ident=&quot;I0&quot; intID=&quot;7&quot;&gt;
+&lt;info&gt;Welcome&lt;/info&gt;
+&lt;php intID=&quot;9&quot;&gt;
+option(&#039;nextbutton&#039;, &#039;Start Study&#039;);
+&lt;/php&gt;
+&lt;text id=&quot;Instruktion0&quot; intID=&quot;20&quot;&gt;
+	&lt;spacing&gt;default&lt;/spacing&gt;
+	&lt;option id=&quot;css-class&quot; value=&quot;default&quot; /&gt;
+&lt;/text&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 4 --&gt;
+&lt;page ident=&quot;JS&quot; intID=&quot;40&quot;&gt;
+&lt;info&gt;JavaScript&lt;/info&gt;
+&lt;php intID=&quot;41&quot;&gt;&lt;![CDATA[
+debug(value(&#039;FO01sJS&#039;));
+if (value(&#039;FO01sJS&#039;) == 1) {
+    text(&#039;JS_restart&#039;); // Text anzeigen bei JS deaktiviert
+    buttonHide(); // Knöpfe ausblenden, sodass der Fragebogen nicht weiter ausgefüllt werden kann
+    pageStop();
+}
+]]&gt;&lt;/php&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 5 --&gt;
+&lt;page ident=&quot;CO&quot; intID=&quot;34&quot;&gt;
+&lt;info&gt;Consent&lt;/info&gt;
+&lt;question id=&quot;FO03&quot; intID=&quot;35&quot; /&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 6 --&gt;
+&lt;page ident=&quot;SC&quot; intID=&quot;25&quot;&gt;
+&lt;info&gt;Screenout Consent&lt;/info&gt;
+&lt;php intID=&quot;31&quot;&gt;&lt;![CDATA[
+//direct redirect
+if (value(&#039;FO03&#039;) == 1) {
+    buttonHide();
+    redirect(&#039;https://survey.maximiles.com/screenout?p=&#039;.$survey_code.&#039;&amp;m=&#039;.$m);
+    pageStop();
+};
+
+/*
+//active redirect alternative
+if (value(&#039;FO03&#039;) == 1) {
+    option(&#039;nextbutton&#039;, &#039;End&#039;);
+    text(&#039;FO04&#039;);
+    //auf nachfolgender Seite (incl. if-condition) platzieren: 
+    //redirect(&#039;https://survey.maximiles.com/screenout?p=&#039;.$survey_code.&#039;&amp;m=&#039;.$m);
+};
+*/
+]]&gt;&lt;/php&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 7 --&gt;
+&lt;page ident=&quot;DE&quot; intID=&quot;1&quot;&gt;
+&lt;info&gt;Demographics&lt;/info&gt;
+&lt;question id=&quot;DE01&quot; intID=&quot;2&quot; /&gt;
+&lt;question id=&quot;DE02&quot; intID=&quot;3&quot; /&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 8 --&gt;
+&lt;page ident=&quot;R&quot; intID=&quot;10&quot;&gt;
+&lt;info&gt;Randomization&lt;/info&gt;
+&lt;php intID=&quot;17&quot;&gt;&lt;![CDATA[
+// überpfüft, dass nicht neu geladen wurde
+if (!isset($nummern)) {
+
+    // Conditions
+    question(&#039;PO01&#039;);
+
+    // Liste der Zahlen 0 bis 9
+    $nummern = range(0,9,1);
+  
+    // Die Liste mischen
+    shuffle($nummern);
+    registerVariable($nummern);
+    put(&#039;IV01_01&#039;, implode(&#039;_&#039;,$nummern));
+
+    // Die Durchgangsnummer wird auf 0 gesetzt, 
+    // da noch kein Durchgang stattgefunden hat
+    $durchgang = 0;
+    registerVariable($durchgang);
+
+};
+]]&gt;&lt;/php&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 9 --&gt;
+&lt;page ident=&quot;I1&quot; intID=&quot;38&quot;&gt;
+&lt;info&gt;Instructions and Conditions&lt;/info&gt;
+&lt;php intID=&quot;18&quot;&gt;&lt;![CDATA[
+$condition = value(&#039;PO01&#039;);
+if ($condition &lt; 7) {
+    $initial_judgment = &#039;yes&#039;;
+} else {
+    $initial_judgment = &#039;no&#039;;
+};
+if (($condition == 1) | ($condition == 2) | ($condition == 7)) {
+    $majority = &#039;deontological&#039;;
+} else if (($condition == 3) | ($condition == 4) | ($condition == 8)) {
+    $majority = &#039;consequentialist&#039;;
+} else {
+    $majority = &#039;control&#039;;
+};
+registerVariable(&#039;condition&#039;);
+registerVariable(&#039;initial_judgment&#039;);
+registerVariable(&#039;majority&#039;);
+
+debug($condition);
+debug($initial_judgment);
+debug($majority);
+
+if ($initial_judgment == &#039;yes&#039;) {
+    if ($majority == &#039;control&#039;) {
+        text(&#039;I1_initialJudgment_control&#039;);
+    } else {
+        text(&#039;I1_initialJudgment_majority&#039;);
+    }
+} else {
+    if ($majority == &#039;control&#039;) {
+        text(&#039;I1_replication_control&#039;);
+    } else {
+        text(&#039;I1_replication_majority&#039;);
+    }
+};
+]]&gt;&lt;/php&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 10 --&gt;
+&lt;page ident=&quot;E1&quot; intID=&quot;15&quot;&gt;
+&lt;info&gt;Initial Judgment&lt;/info&gt;
+&lt;php intID=&quot;4&quot;&gt;&lt;![CDATA[
+debug($condition);
+debug($initial_judgment);
+debug($majority);
+debug($nummern);
+debug($nummern[$durchgang]);
+debug($durchgang);
+
+// Es wird bis zur Seite I2 durchgegangen 
+// um dann wieder hierher zurückzukommen.
+// da 10 Dilemmas, findet der loop 10 mal statt.
+
+loopToPage(&#039;I2&#039;, 10);
+
+// die passende Frage zum Durchgang anzeigen 
+
+replace(&#039;%text%&#039;,dbGet($nummern[$durchgang])[0]);
+replace(&#039;%question%&#039;,dbGet($nummern[$durchgang])[1]);
+if ($initial_judgment==&#039;yes&#039;) {
+    replace(&#039;%jdmt%&#039;, &#039;Please make your &lt;strong&gt;initial&lt;/strong&gt; judgment:&#039;, &#039;html&#039;);
+    question(id(&#039;E1&#039;,$nummern[$durchgang]+1));
+} else {
+    goToPage(&#039;E2&#039;);
+};
+]]&gt;&lt;/php&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 11 --&gt;
+&lt;page ident=&quot;A&quot; intID=&quot;12&quot;&gt;
+&lt;info&gt;Advice&lt;/info&gt;
+&lt;php intID=&quot;13&quot;&gt;&lt;![CDATA[
+if ($majority == &#039;consequentialist&#039;) {
+    replace(&#039;%advice%&#039;, dbGet($nummern[$durchgang])[2]);
+    replace(&#039;%advice_num%&#039;, (dbGet($nummern[$durchgang])[4] * 100).&#039;%&#039;);
+    text(&#039;advice&#039;);
+} else if ($majority == &#039;deontological&#039;) {
+    replace(&#039;%advice%&#039;, dbGet($nummern[$durchgang])[3]);
+    replace(&#039;%advice_num%&#039;, (dbGet($nummern[$durchgang])[4] * 100).&#039;%&#039;);
+    text(&#039;advice&#039;);
+};
+]]&gt;&lt;/php&gt;
+&lt;text id=&quot;Instruktion2&quot; intID=&quot;6&quot;&gt;
+	&lt;spacing&gt;default&lt;/spacing&gt;
+&lt;/text&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 12 --&gt;
+&lt;page ident=&quot;E2&quot; intID=&quot;11&quot;&gt;
+&lt;info&gt;Final Judgment&lt;/info&gt;
+&lt;php intID=&quot;14&quot;&gt;&lt;![CDATA[
+replace(&#039;%text%&#039;, dbGet($nummern[$durchgang])[0]);
+replace(&#039;%question%&#039;, dbGet($nummern[$durchgang])[1]);
+if ($initial_judgment==&#039;yes&#039;) {
+    replace(&#039;%jdmt%&#039;, &#039;Please make your &lt;strong&gt;final&lt;/strong&gt; judgment:&#039;, &#039;html&#039;);
+} else {
+    replace(&#039;%jdmt%&#039;, &#039;&#039;);
+};
+if ($majority == &#039;consequentialist&#039;) {
+    replace(&#039;%prct_yes%&#039;, &#039;: &#039;.(dbGet($nummern[$durchgang])[4] * 100).&#039;%  of previous respondents&#039;);
+    replace(&#039;%prct_no%&#039;, &#039;: &#039;.((1-dbGet($nummern[$durchgang])[4]) * 100).&#039;% of previous respondents&#039;);
+} else if ($majority == &#039;deontological&#039;) {
+    replace(&#039;%prct_yes%&#039;, &#039;: &#039;.((1-dbGet($nummern[$durchgang])[4]) * 100).&#039;% of previous respondents&#039;);
+    replace(&#039;%prct_no%&#039;, &#039;: &#039;.(dbGet($nummern[$durchgang])[4] * 100).&#039;% of previous respondents&#039;);
+} else {
+    replace(&#039;%prct_yes%&#039;, &#039;&#039;);
+    replace(&#039;%prct_no%&#039;, &#039;&#039;);
+};
+question(id(&#039;E2&#039;,$nummern[$durchgang]+1));
+]]&gt;&lt;/php&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 13 --&gt;
+&lt;page ident=&quot;I2&quot; intID=&quot;8&quot;&gt;
+&lt;info&gt;Instructions&lt;/info&gt;
+&lt;php intID=&quot;21&quot;&gt;&lt;![CDATA[
+$durchgang = $durchgang + 1;
+if ($durchgang &lt; 10){
+    text(&quot;Instruktion3&quot;);
+}
+]]&gt;&lt;/php&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 14 --&gt;
+&lt;page ident=&quot;P&quot; intID=&quot;29&quot;&gt;
+&lt;info&gt;Participation&lt;/info&gt;
+&lt;question id=&quot;FO06&quot; intID=&quot;19&quot; /&gt;
+&lt;php intID=&quot;22&quot;&gt;&lt;![CDATA[
+html(
+  &#039;&lt;div style=&quot;text-align: center&quot;&gt;&#039;.
+  buttonCode(&#039;next&#039;).
+  &#039;&lt;/div&gt;&#039;
+);
+]]&gt;&lt;/php&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 15 --&gt;
+&lt;page ident=&quot;DB&quot; intID=&quot;26&quot;&gt;
+&lt;info&gt;Debriefing&lt;/info&gt;
+&lt;text id=&quot;debriefing_and_redirect&quot; intID=&quot;27&quot;&gt;
+	&lt;spacing&gt;default&lt;/spacing&gt;
+&lt;/text&gt;
+&lt;question id=&quot;FO05&quot; intID=&quot;37&quot; /&gt;
+&lt;html intID=&quot;5&quot;&gt;&lt;![CDATA[
+&lt;p&gt;By clicking &quot;Next&quot;, you will be redirected to Maximiles for reimbursement.&lt;/p&gt;
+]]&gt;&lt;/html&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 16 --&gt;
+&lt;page ident=&quot;IDs&quot; intID=&quot;36&quot;&gt;
+&lt;info&gt;Bilendi-ID getrennt erheben&lt;/info&gt;
+&lt;php intID=&quot;39&quot;&gt;&lt;![CDATA[
+question(&#039;FO07&#039;);
+html(&#039;
+    &lt;script type=&quot;text/javascript&quot;&gt;
+        SoSciTools.attachEvent(window, &quot;load&quot;, function(evt) {
+            document.getElementById(&quot;FO07_email&quot;).value = &quot;&#039;.$m.&#039;&quot;;
+            SoSciTools.submitPage();
+        });
+    &lt;/script&gt;
+&#039;);
+]]&gt;&lt;/php&gt;
+&lt;/page&gt;
+
+
+&lt;!-- Seite 17 --&gt;
+&lt;page ident=&quot;RD&quot; intID=&quot;28&quot;&gt;
+&lt;info&gt;Redirect&lt;/info&gt;
+&lt;php intID=&quot;30&quot;&gt;&lt;![CDATA[
+put(&#039;IV02_01&#039;, 1); //als vollständig ausgefüllt werten für N stopping rule
+
+buttonHide();
+redirect(&#039;https://survey.maximiles.com/complete?p=&#039;.$survey_code.&#039;_d867cd97&amp;m=&#039;.$m);
+pageStop();
+]]&gt;&lt;/php&gt;
+&lt;/page&gt;
+
+
+&lt;/questionnaire&gt;</attr>
+<attr id="goodbye">
+<![CDATA[<h1>Thank you very much for your participation!</h1>
+
+<p>If you have any further questions, please contact <a href="mailto:[Email removed for blinded review]">[Name removed for blinded review]</a>.</p>
+ 
+<p>Your answers have been saved so you can close this browser window now.</p>
+
+<!-- Zusätzlicher Abstand (ggf. entfernen/anpassen) -->
+<div style="padding-bottom: 20px"></div>]]>
+</attr>
+<attr id="panelForm">no</attr>
+<attr id="selection">1</attr>
+</attributes.specific>
+</questionnaire>
+<urn id="normal">
+<li>1</li>
+</urn>
+<setting name="DataFilter" key="df" encoding="json">
+{"dfStatus":2}</setting>
+</surveyProject>
